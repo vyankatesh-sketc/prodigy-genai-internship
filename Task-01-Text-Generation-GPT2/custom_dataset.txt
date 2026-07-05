@@ -1,0 +1,7 @@
+Replace this file with your own custom text dataset before running fine_tune.py.
+Ideas: song lyrics from one artist, a collection of your favorite quotes,
+product descriptions, a specific author's writing style, or dialogue from a
+show/book. The more consistent the style, the more noticeable the fine-tuning
+effect will be. Aim for at least a few hundred lines of text for a meaningful
+result — a single short paragraph like this one is only here as a placeholder
+so the script doesn't crash if you run it immediately.

@@ -1,0 +1,14 @@
+Artificial intelligence is transforming the way we live and work. Machine learning models
+can now generate text, images, and even music that resembles human creativity. Generative
+models learn patterns from large amounts of data and use those patterns to create new,
+original content. Text generation is one of the most popular applications of generative AI.
+It powers chatbots, writing assistants, and creative tools used by millions of people every
+day. A Markov chain is one of the simplest ways to generate text. It works by looking at
+the previous few words and predicting what word is likely to come next, based on patterns
+seen in training data. Although simple, Markov chains can produce surprisingly coherent
+sentences when trained on enough text. Deep learning models like GPT-2 take this idea much
+further by using neural networks to understand context over much longer sequences. As
+technology continues to advance, generative models are becoming more powerful, more
+efficient, and more widely used across industries such as healthcare, entertainment,
+education, and software development. The future of generative AI looks incredibly
+promising, with new breakthroughs happening every year.

@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pth
+*.ckpt
+*.safetensors
+outputs/
+generated_images/
+checkpoints/
+.DS_Store
